@@ -1,0 +1,401 @@
+{
+ "cells": [
+  {
+   "cell_type": "markdown",
+   "id": "7bc4c93d",
+   "metadata": {},
+   "source": [
+    "# Python Loops - Beginner Complete"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "5f9ca784",
+   "metadata": {},
+   "source": [
+    "## Why Do We Need Loops?"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "c4f32ec6",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "print(\"Hello\")\n",
+    "print(\"Hello\")\n",
+    "print(\"Hello\")\n",
+    "print(\"Hello\")\n",
+    "print(\"Hello\")"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "84e504da",
+   "metadata": {},
+   "source": [
+    "## for Loop Syntax"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "fb1eb923",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "# for variable in range(start, stop, step):\n",
+    "#     print(variable)"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "eb1870c9",
+   "metadata": {},
+   "source": [
+    "## Print Numbers 1 to 5"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "7f3b5ecc",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "for i in range(1,6):\n",
+    "    print(i)"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "62753fe5",
+   "metadata": {},
+   "source": [
+    "## Print Numbers 0 to 4"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "19b6f068",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "for i in range(5):\n",
+    "    print(i)"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "2062bf32",
+   "metadata": {},
+   "source": [
+    "## Print Even Numbers"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "e6f1e69f",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "for i in range(2,11,2):\n",
+    "    print(i)"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "63186f3c",
+   "metadata": {},
+   "source": [
+    "## Print Odd Numbers"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "9319060d",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "for i in range(1,10,2):\n",
+    "    print(i)"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "8c0cfb24",
+   "metadata": {},
+   "source": [
+    "## Reverse Counting"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "fa046840",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "for i in range(10,0,-1):\n",
+    "    print(i)"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "011bc1fb",
+   "metadata": {},
+   "source": [
+    "## Multiplication Table"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "b3b1fba3",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "number=int(input(\"Enter Number: \"))\n",
+    "for i in range(1,11):\n",
+    "    print(number,\"x\",i,\"=\",number*i)"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "399fb412",
+   "metadata": {},
+   "source": [
+    "## Sum of First 10 Numbers"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "f7078313",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "total=0\n",
+    "for i in range(1,11):\n",
+    "    total+=i\n",
+    "print(total)"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "8e6ada2b",
+   "metadata": {},
+   "source": [
+    "## Loop Through a List"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "b1965028",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "fruits=[\"Apple\",\"Banana\",\"Mango\"]\n",
+    "for fruit in fruits:\n",
+    "    print(fruit)"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "137ab0ac",
+   "metadata": {},
+   "source": [
+    "## Pattern 1"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "a6f593c4",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "for i in range(1,6):\n",
+    "    print(\"*\")"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "78ce7d0d",
+   "metadata": {},
+   "source": [
+    "## Pattern 2"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "68a6a2cb",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "for i in range(1,6):\n",
+    "    print(\"*\"*i)"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "3dc6a17f",
+   "metadata": {},
+   "source": [
+    "## Pattern 3"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "5ca99b84",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "for i in range(5,0,-1):\n",
+    "    print(\"*\"*i)"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "2108f2a0",
+   "metadata": {},
+   "source": [
+    "## Pattern 4"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "cbb7e851",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "for i in range(1,6):\n",
+    "    for j in range(i):\n",
+    "        print(\"*\", end=\"\")\n",
+    "    print()"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "649aaa43",
+   "metadata": {},
+   "source": [
+    "## Pattern 5"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "aeae0406",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "for i in range(5,0,-1):\n",
+    "    for j in range(i):\n",
+    "        print(\"*\", end=\"\")\n",
+    "    print()"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "21124c80",
+   "metadata": {},
+   "source": [
+    "## while Loop - Print 1 to 5"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "63ca825f",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "i=1\n",
+    "while i<=5:\n",
+    "    print(i)\n",
+    "    i+=1"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "6649bb3c",
+   "metadata": {},
+   "source": [
+    "## while Loop - Reverse Counting"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "b3be60fa",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "i=10\n",
+    "while i>=1:\n",
+    "    print(i)\n",
+    "    i-=1"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "0ae4ee68",
+   "metadata": {},
+   "source": [
+    "## Mini Project - Fibonacci"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "c9f0cb07",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "n=int(input(\"Enter Number of Terms: \"))\n",
+    "a,b=0,1\n",
+    "for i in range(n):\n",
+    "    print(a,end=\" \")\n",
+    "    a,b=b,a+b"
+   ]
+  },
+  {
+   "cell_type": "markdown",
+   "id": "9d5988ad",
+   "metadata": {},
+   "source": [
+    "## Mini Project - Prime Number"
+   ]
+  },
+  {
+   "cell_type": "code",
+   "execution_count": null,
+   "id": "2d7e2cad",
+   "metadata": {},
+   "outputs": [],
+   "source": [
+    "number=int(input(\"Enter Number: \"))\n",
+    "count=0\n",
+    "for i in range(1,number+1):\n",
+    "    if number%i==0:\n",
+    "        count+=1\n",
+    "if count==2:\n",
+    "    print(\"Prime Number\")\n",
+    "else:\n",
+    "    print(\"Not Prime Number\")"
+   ]
+  }
+ ],
+ "metadata": {},
+ "nbformat": 4,
+ "nbformat_minor": 5
+}
